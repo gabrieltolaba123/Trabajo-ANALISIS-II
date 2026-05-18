@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f1f5;
+    padding: 30px;
+}
+
+/* Tabla */
+table{
+    width: 900px;
+    border-radius: 10px;
+    background-color: rgb(243, 243, 237);
+}
+
+/* Celdas y bordes */
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Encabezados */
+th{
+    background-color: #ddf7ef;
+}
+
+/* Menús desplegables */
+select{
+    padding: 6px;
+    border-radius: 5px;
+    width: 150px;
+}
