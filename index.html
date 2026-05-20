@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reglas de Integridad Referencial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Reglas de Integridad Referencial</h1>
+        <img src="Logo\Logo_YCAB.jpeg" alt="Logo_YCAB" width="250" height="150">
+    </header>
+    
+    <table class="tabla1">
+        <thead>
+            <tr>
+                <th colspan="2">Tablas</th>
+                <th colspan="3">Reglas</th>
+            </tr>
+            <tr>
+                <th>Padre</th>
+                <th>Hijo</th>
+                <th>Insercion</th>
+                <th>Modificacion</th>
+                <th>Eliminacion</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Jugadores</td>
+                <td>Planillas</td>
+
+                <td>
+                    <select class="insercion-jugadores-planillas" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-jugadores-planillas" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-jugadores-planillas" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Jugadores</td>
+                <td>Traspasos</td>
+
+                <td>
+                    <select class="insercion-jugadores-traspasos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-jugadores-traspasos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-jugadores-traspasos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Jugadores</td>
+                <td>Inscripciones</td>
+
+                <td>
+                    <select class="insercion-jugadores-inscripciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-jugadores-inscripciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-jugadores-inscripciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Predios</td>
+                <td>Partidos</td>
+
+                <td>
+                    <select class="insercion-predios-partidos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-predios-partidos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-predios-partidos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Partidos</td>
+                <td>Resultados</td>
+
+                <td>
+                    <select class="insercion-partidos-resultados" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-partidos-resultados" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-partidos-resultados" name="eliminacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Partidos</td>
+                <td>Planillas</td>
+
+                <td>
+                    <select class="insercion-partidos-planillas" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-partidos-planillas" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-partidos-planillas" name="eliminacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Categorias</td>
+                <td>Torneos</td>
+
+                <td>
+                    <select class="insercion-categorias-torneos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-categorias-torneos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-categorias-torneos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Tipos_de_torneos</td>
+                <td>Torneos</td>
+
+                <td>
+                    <select class="insercion-tipos_de_torneos-torneos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-tipos_de_torneos-torneos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-tipos_de_torneos-torneos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Torneos</td>
+                <td>Traspasos</td>
+
+                <td>
+                    <select class="insercion-torneos-traspasos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-torneos-traspasos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-torneos-traspasos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Torneos</td>
+                <td>Temporadas</td>
+
+                <td>
+                    <select class="insercion-torneos-temporadas" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-torneos-temporadas" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-torneos-temporadas" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Fechas</td>
+                <td>Partidos</td>
+
+                <td>
+                    <select class="insercion-fechas-partidos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-fechas-partidos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-fechas-partidos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+        <tbody>
+            <tr>
+                <td>Temporadas</td>
+                <td>Inscripciones</td>
+
+                <td>
+                    <select class="insercion-temporadas-inscripciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-temporadas-inscripciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-temporadas-inscripciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Temporadas</td>
+                <td>Traspasos</td>
+
+                <td>
+                    <select class="insercion-temporadas-traspasos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-temporadas-traspasos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-temporadas-traspasos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Temporadas</td>
+                <td>Fechas</td>
+
+                <td>
+                    <select class="insercion-temporadas-fechas" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-temporadas-fechas" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-temporadas-fechas" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Temporadas</td>
+                <td>Grupos</td>
+
+                <td>
+                    <select class="insercion-temporadas-grupos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-temporadas-grupos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-temporadas-grupos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Temporadas</td>
+                <td>Tablas_de_posiciones</td>
+
+                <td>
+                    <select class="insercion-temporadas-tablas_de_posiciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-temporadas-tablas_de_posiciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-temporadas-tablas_de_posiciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+        
+        <tbody>
+            <tr>
+                <td>Grupos</td>
+                <td>Tablas_de_posiciones</td>
+
+                <td>
+                    <select class="insercion-grupos-tablas_de_posiciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-grupos-tablas_de_posiciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-grupos-tablas_de_posiciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Grupos</td>
+                <td>Partidos</td>
+
+                <td>
+                    <select class="insercion-grupos-partidos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-grupos-partidos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-grupos-partidos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Grupos</td>
+                <td>Inscripciones</td>
+
+                <td>
+                    <select class="insercion-grupos-inscripciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-grupos-inscripciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-grupos-inscripciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Grupos</td>
+                <td>Partidos</td>
+
+                <td>
+                    <select class="insercion-grupos-partidos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-grupos-partidos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-grupos-partidos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Premios_grupales</td>
+                <td>Premios_equipos</td>
+
+                <td>
+                    <select class="insercion-premios_grupales-premios_equipos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-premios_grupales-premios_equipos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-premios_grupales-premios_equipos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Premios_individuales</td>
+                <td>Premios_jugadores</td>
+
+                <td>
+                    <select class="insercion-premios_individuales-premios_jugadores" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-premios_individuales-premios_jugadores" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-premios_individuales-premios_jugadores" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Inscripciones</td>
+                <td>Premios_jugadores</td>
+
+                <td>
+                    <select class="insercion-inscripciones-premios_jugadores" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-inscripciones-premios_jugadores" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-inscripciones-premios_jugadores" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Inscripciones</td>
+                <td>Premios_equipos</td>
+
+                <td>
+                    <select class="insercion-inscripciones-premios_equipos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-inscripciones-premios_equipos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-inscripciones-premios_equipos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Inscripciones</td>
+                <td>Partidos</td>
+
+                <td>
+                    <select class="insercion-inscripciones-partidos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-inscripciones-partidos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-inscripciones-partidos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Equipos</td>
+                <td>Tablas_de_posiciones</td>
+
+                <td>
+                    <select class="insercion-equipos-tablas_de_posiciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-equipos-tablas_de_posiciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-equipos-tablas_de_posiciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Equipos</td>
+                <td>Inscripciones</td>
+
+                <td>
+                    <select class="insercion-equipos-inscripciones" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-equipos-inscripciones" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-equipos-inscripciones" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Equipos</td>
+                <td>Entrenadores</td>
+
+                <td>
+                    <select class="insercion-equipos-entrenadores" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-equipos-entrenadores" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-equipos-entrenadores" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Equipos</td>
+                <td>Planillas</td>
+
+                <td>
+                    <select class="insercion-equipos-planillas" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-equipos-planillas" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-equipos-planillas" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+
+        <tbody>
+            <tr>
+                <td>Equipos</td>
+                <td>Traspasos</td>
+
+                <td>
+                    <select class="insercion-equipos-traspasos" name="insercion">
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="modificacion-equipos-traspasos" name="modificacion">
+                        <option value="cascada">Cascada</option>
+                        <option value="restringir">Restringir</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+                <td>
+                    <select class="eliminacion-equipos-traspasos" name="eliminacion">
+                        <option value="restringir">Restringir</option>
+                        <option value="cascada">Cascada</option>
+                        <option value="ignorar">Ignorar</option>
+                    </select>
+                </td>
+
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>
